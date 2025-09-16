@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="manifest" href="manifest.json">
+    <link rel="manifest" href="./manifest.json">
+</head>
+<body>
+    
+
+<div class="nav w-[max] h-[100px] bg-black flex justify-around gap-[100px] items-center">
+  <p class="text-white font-medium text-2xl">Artists</p>
+  <p class="text-white font-medium text-2xl">Music</p>
+  <p class="text-white font-medium text-2xl">Player</p>
+</div>
+    
+
+
+  <div class="wrapper_music flex flex-col gap-[50px] m-[50px]">
+
+    </div>
+
+
+
+    
+    <script src="main.js"></script>
+    <script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("./sw.js");
+}
+</script>
+<script>
+IterationMusic()
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js").then(() => {
+    console.log("Service Worker зарегистрирован");
+  });
+}</script>
+
+</body>
+</html>
